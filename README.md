@@ -2,7 +2,7 @@
 
 Tradução não oficial para Português (Brasil) do livro de missões (FTB Quests) do modpack Create: Ultimate Selection 2 (Minecraft 1.21.1 / NeoForge).
 
-![Preview das Quests em PT-BR]
+[Preview das Quests em PT-BR]
 
 <img width="1707" height="1071" alt="image" src="https://github.com/user-attachments/assets/c942bcff-2157-4182-84d6-dd5acbfbe938" />
 
